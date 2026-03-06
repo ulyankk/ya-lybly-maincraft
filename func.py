@@ -413,7 +413,7 @@ if __name__ == "__main__":
     db.search_rows_by_column_value("Specialty", "ЛОР")
     db.search_rows_by_column_value("LastName", "Доктор", exact_match=False)
 
-    # 6. Удаление таблицы (осторожно!)
+    # 6. Удаление таблицы
     # db.drop_table()
 
     # 7. Добавление/удаление столбцов
